@@ -27,3 +27,9 @@ sources from the original `winlua-crossbuild` tag `v.2011c`
 The scripts expect the original `/storage` directory layout and prepatched
 dependencies. They are preserved for reference. See [WinLua4](https://github.com/WinLua/WinLua4)
 for the current SDK project.
+
+## Historical LuaIcon artwork
+
+The [LuaIcon artwork](legacy/LuaIcon/) includes the original CorelDRAW, ICO, PDF,
+PNG, and SVG files from the LuaIcon repository at commit
+`eaa812540680bbd832d8f0a193c2ee2963c82d52`. See the [original copyright notice](legacy/LuaIcon/README.md).
