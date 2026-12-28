@@ -16,3 +16,14 @@ Lua, LuaFileSystem, WinLua, Sol2, LLVM-Mingw and Mingw Windows System Libraries 
   See below for the actual license texts. Actually both licenses are BSD-style
   Open Source licenses. In case of any license issues related to OpenSSL
   please contact openssl-core@openssl.org.
+
+## Historical cross-build scripts
+
+The [WinLua 2011c cross-build scripts](legacy/winlua-crossbuild/) preserve the
+shell driver, XMake project, CMake toolchain files, and Windows resource
+sources from the original `winlua-crossbuild` tag `v.2011c`
+(commit `1958727291c0c3d20da27d911aabad79f62bfedc`).
+
+The scripts expect the original `/storage` directory layout and prepatched
+dependencies. They are preserved for reference. See [WinLua4](https://github.com/WinLua/WinLua4)
+for the current SDK project.
